@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:35:25Z",
+  "last_updated": "2026-12-31T01:30:22Z",
   "calendar_mode": "BASELINE",
   "active_exam_course": null,
   "cards": [
@@ -11956,6 +11956,243 @@
       "topic": "The largest of the three Mohr circles"
     },
     {
+      "id": "rss_espn_nfl_bf8f73837484366109",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Saints QB Shough placed on IR, to remain starter in '27, says Moore",
+      "body_markdown": "The Saints placed QB Tyler Shough on injured reserve Wednesday, ending his season, but head coach Kellen Moore says Shough will remain the team's starter in 2027.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50923654/saints-qb-shough-placed-ir-remain-starter-2027",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_af125afa5e134e30ac",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Cowboys WR Pickens fined $100K for violating NFL's media policy",
+      "body_markdown": "The NFL has fined Cowboys wide receiver George Pickens $100,000 for failing to adhere to the league's media policy.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50922942/cowboys-wr-pickens-fined-100k-violating-nfl-media-policy",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_a5f96be780395dd39f",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Harbaugh: Insulting to think interaction with Skattebo affected playing time",
+      "body_markdown": "Cam Skattebo will be the Giants' starting running back Sunday despite comments he made to coach John Harbaugh on the sideline vs. the Lions.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50924807/giants-john-harbaugh-says-no-tension-cam-skattebo",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_7534e3d10a0df66923",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Miffed Jets QB Smith: 'No place' in NFL for hit by Patriots DT Williams",
+      "body_markdown": "Jets quarterback Geno Smith is still miffed by the low hit that caused his knee injury, delivered by Patriots defensive tackle Milton Williams.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50921863/jets-qb-smith-no-place-nfl-hit-patriots-dt-williams",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_7396c0a36bed9c73c3",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Packers' Franklin fined by NFL, not suspended for Monangai leg grab",
+      "body_markdown": "The NFL has fined Zaire Franklin but will not suspend the Packers LB for grabbing the leg of Bears RB Kyle Monangai on Christmas Day.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50922210/zaire-franklin-fined-not-suspended-kyle-monangai-grab",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_6a5ef2bfa9111f957a",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "👀 Sizing up AFC wild-card playoff race: The fight for two spots",
+      "body_markdown": "The Browns, Patriots and Steelers are fighting for two wild-card spots, but all three suffered bad losses Sunday. Let's sort out this race with two weeks left.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_699a681678336a4538",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Ertz: Disappointed not to set Eagles record at home, but me, Sirianni all good",
+      "body_markdown": "Tight end Zach Ertz on Wednesday expressed disappointment about not getting the chance to break the Eagles receptions record at home last week.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50923870/zach-ertz-disappointed-not-set-eagles-record-home",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_57fd1ef5c512dae046",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Harbaugh addresses Rodgers chatter, says Giants open to any QB available",
+      "body_markdown": "The Giants are considering all options in their pursuit to add another QB, with Aaron Rodgers among them, sources told ESPN and NFL Network.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50919778/source-aaron-rodgers-qbs-considered-giants",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_37a37e0efbd70300f3",
+      "created_at": "2026-12-31T01:10:29Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Lions RB Gibbs (hip) on track to face Bears with NFC North title on line",
+      "body_markdown": "Lions RB Jahmyr Gibbs, who said he had a \"little bone bruise\" on his hip, is on track to play in Sunday's NFC North title showdown with the Bears.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50924521/lions-jahmyr-gibbs-track-nfc-north-showdown-vs-bears",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_guardian_us_b21b13610c69433a19",
+      "created_at": "2026-12-31T01:09:30Z",
+      "category": "NEWS",
+      "course_tag": null,
+      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+      "body_markdown": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women coming and going but did not believe they were underage or in trouble, according to a nearly year-long study by state lawmakers released on Wednesday. The depositions were among new information gathered by the New Mexico Survivors’ Truth Commission in a final report that delivered a scathing attack on law enforcement for not following up on reports of trafficking and sexual…",
+      "solution_markdown": null,
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_broncos_099bbff210b3d62e40",
+      "created_at": "2026-12-31T01:00:19Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Broncos Notebook: Denver 'hungry for more' ahead of prime-time matchup vs. Patriots, G Nick Gargiulo's return to practice 'a special moment'",
+      "body_markdown": "“It’s like any dessert,\" wide receiver Courtland Sutton said. \"You have that first bite, and you tell yourself, ‘I’m only going to have half of it.’ But then you get halfway through it, and you’re like, ‘I think I’m just going to finish that thing.’",
+      "solution_markdown": null,
+      "source_url": "https://www.denverbroncos.com/news/broncos-notebook-denver-hungry-for-more-ahead-of-prime-time-matchup-vs-patriots-g-nick-gargiulo-s-return-to-practice-a-special-moment",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_nhl_mammoth_3da4b88d636ba2fda0",
+      "created_at": "2026-12-31T00:45:33Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Logan Cooley Named to 2027 NHL All-Star Skills",
+      "body_markdown": "Today, the National Hockey League announced that Utah Mammoth forward Logan Cooley has been selected by the NHL and NHLPA to be included in the 2027 NHL All-Star Skills. He is the third player to be named to this year’s NHL All-Star Skills, joining Matthew Schaefer (NY Islanders) and Tim",
+      "solution_markdown": null,
+      "source_url": "https://www.nhl.com/utah/news/logan-cooley-named-to-2027-nhl-all-star-skills-release-12-30-26",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey",
+      "team": "Utah Mammoth",
+      "image_url": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/mwledv3g6wrfykfzfgcb.png"
+    },
+    {
+      "id": "rss_espn_nhl_d47ad9664677d26b2e",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "🎁 Wyshynski gives gifts to all 32 teams",
+      "body_markdown": "It's the time of year to brighten spirits and be merry. We take the stress out of shopping for your favorite team.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50862846/nhl-2026-27-all-32-teams-players-projections-trades-holiday-break",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_espn_nhl_88ea73d64f48906987",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Kvasnicka's OT goal carries U.S. past Finland in world junior hockey",
+      "body_markdown": "Jacob Kvasnicka scored at 3:32 of overtime off a feed from University of Minnesota teammate Wyatt Cullen to give the United States a 2-1 victory over Finland on Tuesday in the world junior hockey championship.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/olympics/hockey/story/_/id/50914675/jacob-kvasnicka-scores-ot-lift-us-finland-world-junior-hockey",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_espn_nhl_746fcf379eedc04a50",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Forsberg scores, makes 2 clutch stops in Predators' shootout win",
+      "body_markdown": "Filip Forsberg is known for his ability to score. He can make a save or two, as well.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50917132/filip-forsberg-scores-makes-2-saves-predators-rally",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_espn_nhl_3bf39491fdec5c4d9d",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Lightning suspend Kucherov without pay until 'suitable trade' can be made",
+      "body_markdown": "The Lightning suspended MVP Nikita Kucherov without pay on Wednesday \"until a suitable trade can be arranged\" for the disgruntled winger, the team announced.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50922850/lightning-suspend-kucherov-suitable-trade-made",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_espn_nhl_250cbc002d9ac05cce",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "'Right guy at the right time': Chayka counting on Gallant to rescue Maple Leafs",
+      "body_markdown": "With his team reeling, and more than half the season left to play, Maple Leafs GM John Chayka introduced Gerard Gallant as the interim coach to signal he won't throw in the towel yet -- even as Toronto appears further than ever from being a contender.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50905241/with-long-way-go-chayka-maple-leafs-turn-gallant",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_espn_nhl_1f940e159f4ea7dcee",
+      "created_at": "2026-12-31T00:21:05Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "In final scheduled game vs. McDavid, Ovechkin reaches 1,700th point in Capitals' win",
+      "body_markdown": "In his last regular-season matchup against Connor McDavid and the Edmonton Oilers on Monday night, Alex Ovechkin was credited with an assist for his 1,700th career point in the Washington Capitals' 4-2 victory at Capital One Arena.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50906780/alex-ovechkin-reaches-1700th-points-capitals-top-oilers",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
+      "id": "rss_guardian_us_75e88871a8774cfabc",
+      "created_at": "2026-12-31T00:11:28Z",
+      "category": "NEWS",
+      "course_tag": null,
+      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "body_markdown": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los Angeles area on New Year’s Day. Organizers announced on Wednesday that the famous parade would be delayed due to the expected heavy rain and dangerous winds throughout southern California. Continue reading...",
+      "solution_markdown": null,
+      "source_url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_bbc_world_690ee777bcce275fc4",
       "created_at": "2026-12-30T23:17:53Z",
       "category": "NEWS",
@@ -11966,6 +12203,19 @@
       "source_url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "parent_card_id": null,
       "comments": []
+    },
+    {
+      "id": "rss_espn_nhl_230d11ad005c9c80e3",
+      "created_at": "2026-12-30T22:56:47Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "NHL Tonight: Divisional showdowns top Wednesday's five-game schedule",
+      "body_markdown": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50910878/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
     },
     {
       "id": "rss_npr_365f58f4154f91cc66",
@@ -12016,6 +12266,30 @@
       "comments": []
     },
     {
+      "id": "rss_espn_nfl_fd389b0e71411f88bb",
+      "created_at": "2026-12-30T22:00:26Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "You won't believe who Detroit Lions fans are supporting in Pro Bowl voting",
+      "body_markdown": "Lions fans have a sneaky strategy to make the Bears signal-caller a first-ballot Pro Bowler.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50922344/detroit-lions-fans-vote-caleb-williams-pro-bowl",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_85eec1887a4694304e",
+      "created_at": "2026-12-30T21:59:50Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Can the Chiefs dominate via defense? NFL Week 16 lingering questions",
+      "body_markdown": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_guardian_us_257d54f026ab0e46ec",
       "created_at": "2026-12-30T21:58:12Z",
       "category": "NEWS",
@@ -12033,7 +12307,7 @@
       "category": "NEWS",
       "course_tag": null,
       "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "body_markdown": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25% range at its last meeting of the year, with new economic projections showing officials split…",
+      "body_markdown": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session. The Fed unanimously approved a quarter-point policy rate increase to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split…",
       "solution_markdown": null,
       "source_url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
       "parent_card_id": null,
@@ -12072,6 +12346,30 @@
       "body_markdown": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, [...]",
       "solution_markdown": null,
       "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_e0eada5179578cf8d0",
+      "created_at": "2026-12-30T20:08:01Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "'He's as good as I've ever been around': 5 ways Aaron Glenn has flipped the Jets' narrative",
+      "body_markdown": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_85b492a9f46fd93dc1",
+      "created_at": "2026-12-30T20:08:01Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "3 keys to Jaguars' playoff run: Will Trevor Lawrence, Parker Washington revive connection?",
+      "body_markdown": "With two weeks until the playoffs, Jacksonville has time to focus on three areas that can make a difference in January.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50921516/jaguars-key-playoffs-lawrence-washington-hines-allen",
       "parent_card_id": null,
       "comments": []
     },
@@ -12165,7 +12463,7 @@
       "category": "NEWS",
       "course_tag": null,
       "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
-      "body_markdown": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park forecast A huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas. Yosemite national park, about four hours east of San Francisco , announced it would be closed to visitors from Wednesday until Friday morning because of the storm. The park said in a statement that there could be 8-12in…",
+      "body_markdown": "Flooding hits Santa Cruz and Monterey counties as up to 12in forecast for Yosemite national park A huge winter storm slammed the San Francisco Bay Area with more flash flooding on its second day on Wednesday and threatened to disrupt new year’s plans across California with several more days of soaking rains, powerful winds and blizzard conditions in mountain areas. Yosemite national park, about four hours east of San Francisco , announced it would be closed to visitors from Wednesday until Friday morning because of the storm. The park said in a statement that there could be 8-12in (about…",
       "solution_markdown": null,
       "source_url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
       "parent_card_id": null,
@@ -12180,6 +12478,18 @@
       "body_markdown": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
       "solution_markdown": null,
       "source_url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_2039aa2682732eeb31",
+      "created_at": "2026-12-30T18:44:14Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Relive the top 10 iconic SB photos from Elway's helicopter to Tyree's helmet catch",
+      "body_markdown": "The greatest moments captured in photos, including a pair each from the Patriots and Steelers. Who's No. 1?",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
       "parent_card_id": null,
       "comments": []
     },
@@ -12200,8 +12510,8 @@
       "created_at": "2026-12-30T18:09:22Z",
       "category": "NEWS",
       "course_tag": null,
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "body_markdown": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "body_markdown": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
       "solution_markdown": null,
       "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "parent_card_id": null,
@@ -12328,6 +12638,30 @@
       "comments": []
     },
     {
+      "id": "rss_espn_nfl_ee1009777a53e3318a",
+      "created_at": "2026-12-30T16:16:08Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Matchup rankings for Week 17: Burrow, Douglas in good spots, but what about Hubbard?",
+      "body_markdown": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_dfd9254b088fbded99",
+      "created_at": "2026-12-30T16:16:08Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+      "body_markdown": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_smithsonian_cd5415d38f06edcf75",
       "created_at": "2026-12-30T16:12:29Z",
       "category": "STORY",
@@ -12367,6 +12701,30 @@
       "image_url": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/aivyaxgatro4i6baamrj.png"
     },
     {
+      "id": "rss_espn_nfl_8d907de528c0e00fa1",
+      "created_at": "2026-12-30T15:41:50Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Seven things Solak thinks: Brock Bowers and the best TE season since 2020? Jeffery Simmons for DPOY?",
+      "body_markdown": "Let's kick off Week 17 with takes on impressive seasons from Bowers and Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_6f1e11cdc4a68c9240",
+      "created_at": "2026-12-30T15:41:31Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
+      "body_markdown": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_guardian_us_5fedd7f27acd71d2b5",
       "created_at": "2026-12-30T15:37:27Z",
       "category": "NEWS",
@@ -12375,6 +12733,18 @@
       "body_markdown": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress. The organization said that while the US strike on Cuba was illegal under international and US law, the Cuban government was an “example of an alternative to US capitalism, imperialism…",
       "solution_markdown": null,
       "source_url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_058cd5792b4ee308ee",
+      "created_at": "2026-12-30T15:35:55Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Why the Cowboys' offense isn't as good as you might think",
+      "body_markdown": "Dallas has piled up a lot of offensive stats, but it hasn't come through when needed most.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
       "parent_card_id": null,
       "comments": []
     },
@@ -12403,6 +12773,18 @@
       "comments": []
     },
     {
+      "id": "rss_espn_nfl_68b96c983c959b7d7f",
+      "created_at": "2026-12-30T15:26:49Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+      "body_markdown": "Cousins' bad plays at critical times are causing the Vikings to search for answers as the postseason nears.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_npr_fb2f62c3351d941fdf",
       "created_at": "2026-12-30T15:18:47Z",
       "category": "NEWS",
@@ -12411,6 +12793,18 @@
       "body_markdown": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
       "solution_markdown": null,
       "source_url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_2c1b5ac20775424691",
+      "created_at": "2026-12-30T15:11:03Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Updated NFL Power Rankings: How all 32 teams stack up with two weeks left in the season",
+      "body_markdown": "We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
       "parent_card_id": null,
       "comments": []
     },
@@ -13180,6 +13574,19 @@
       "comments": []
     },
     {
+      "id": "rss_espn_nhl_cf7998e15e86d982ac",
+      "created_at": "2026-12-29T20:25:26Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Defenseman Manson (ankle) back in Avs lineup after 2-month absence",
+      "body_markdown": "Colorado defenseman Josh Manson will be back in lineup Tuesday night against the Blues after missing the last two months for the Avs due to an ankle injury.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50912432/josh-manson-ankle-back-avs-lineup-2-month-absence",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
       "id": "rss_guardian_us_66b2e37daa9b37c4d5",
       "created_at": "2026-12-29T20:16:21Z",
       "category": "NEWS",
@@ -13443,6 +13850,30 @@
       "body_markdown": "Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences A fast-moving brush fire on Hawaii’s Big Island consumed more than 1,000 acres (400 hectares) as of Tuesday, threatening dozens of homes and leading to mandatory evacuation orders. The fire began at about 2pm local time on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said. Local residents posted on social media early Tuesday that the flames were within several hundred feet of houses and apartment complexes, while emergency crews used bulldozers to dig…",
       "solution_markdown": null,
       "source_url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_c2ad897f9bcfb184c1",
+      "created_at": "2026-12-29T15:29:00Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Early bets for Week 17: 3 totals and 1 spread to take now",
+      "body_markdown": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
+      "id": "rss_espn_nfl_959c287f2489041bd6",
+      "created_at": "2026-12-29T15:29:00Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "NFL Week 17 odds for every game: Bears early favorites over Lions",
+      "body_markdown": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals",
       "parent_card_id": null,
       "comments": []
     },
@@ -14065,6 +14496,19 @@
       "comments": []
     },
     {
+      "id": "rss_espn_nhl_c8b4bc5e60219d5a55",
+      "created_at": "2026-12-28T21:40:57Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Turn the Villa teal: San Jose Sharks announce 'Love Island' night against Capitals",
+      "body_markdown": "The first official pro sports collaboration for the reality dating franchise is with an NHL team, the Sharks.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/nhl/story/_/id/50903291/san-jose-sharks-love-island-night",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
+    },
+    {
       "id": "rss_nhl_avalanche_d9f7a4f666dd5e3e50",
       "created_at": "2026-12-28T21:30:55Z",
       "category": "SPORTS",
@@ -14285,6 +14729,19 @@
       "source_url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
       "parent_card_id": null,
       "comments": []
+    },
+    {
+      "id": "rss_espn_nhl_fbd89eac460c9e48c2",
+      "created_at": "2026-12-28T17:34:30Z",
+      "category": "SPORTS",
+      "course_tag": null,
+      "title": "Pickups: Check your league for Eberle, Stenberg ahead of busy week",
+      "body_markdown": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
+      "solution_markdown": null,
+      "source_url": "https://www.espn.com/fantasy/hockey/story/_/id/50901677/fantasy-hockey-picks-forwards-defense-goalies-streamers",
+      "parent_card_id": null,
+      "comments": [],
+      "sport": "hockey"
     },
     {
       "id": "rss_guardian_us_f03cd10918167d6226",
@@ -17255,6 +17712,18 @@
       "comments": []
     },
     {
+      "id": "rss_bbc_technology_412e31d92feaffa6db",
+      "created_at": "2026-12-24T12:52:12Z",
+      "category": "NEWS",
+      "course_tag": null,
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "body_markdown": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "solution_markdown": null,
+      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "parent_card_id": null,
+      "comments": []
+    },
+    {
       "id": "rss_bbc_world_d9628e89143e94c877",
       "created_at": "2026-12-24T12:35:23Z",
       "category": "NEWS",
@@ -17590,54 +18059,6 @@
       "parent_card_id": null,
       "comments": [],
       "sport": "hockey"
-    },
-    {
-      "id": "rss_guardian_us_1a59442f6881480a5d",
-      "created_at": "2026-12-24T00:56:48Z",
-      "category": "NEWS",
-      "course_tag": null,
-      "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-      "body_markdown": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by an ICE agent during a September traffic stop in north Austin, Texas. “Wilber Rafael Garces Perez has finally been released and is free in time for Christmas,” his lawyer Kate Lincoln-Goldfinch wrote Wednesday on social media. “He is looking forward to being home and spending the holidays with his loved ones.” Continue reading...",
-      "solution_markdown": null,
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
-      "parent_card_id": null,
-      "comments": []
-    },
-    {
-      "id": "rss_guardian_us_efdc7113934ec3f488",
-      "created_at": "2026-12-23T23:56:22Z",
-      "category": "NEWS",
-      "course_tag": null,
-      "title": "Three people killed after warehouse under construction in Texas collapses",
-      "body_markdown": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three people and injuring three others, authorities said. The collapse happened near Laredo, on the border with Mexico, shortly before 11am, the Webb county sheriff’s office said in a news release. Continue reading...",
-      "solution_markdown": null,
-      "source_url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-      "parent_card_id": null,
-      "comments": []
-    },
-    {
-      "id": "rss_bbc_world_6eb13e7ca73b534c81",
-      "created_at": "2026-12-23T23:54:02Z",
-      "category": "NEWS",
-      "course_tag": null,
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "body_markdown": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "solution_markdown": null,
-      "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "parent_card_id": null,
-      "comments": []
-    },
-    {
-      "id": "rss_bbc_world_c8b089b53b93f38a19",
-      "created_at": "2026-12-23T23:35:36Z",
-      "category": "NEWS",
-      "course_tag": null,
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "body_markdown": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "solution_markdown": null,
-      "source_url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "parent_card_id": null,
-      "comments": []
     },
     {
       "id": "rss_nasa_56c9513bac4e553fe7",
